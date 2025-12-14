@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manar ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- START SCREEN -->
+  <div class="screen active" id="startScreen">
+    <h1>Manar ❤️</h1>
+    <p>
+      مرحبا بحبّي 💕<br>
+      جاهزة تلعب لعبة حب مضحكة؟ 😘
+    </p>
+    <button onclick="startGame()">نبداو 🎮</button>
+  </div>
+
+  <!-- QUIZ SCREEN -->
+  <div class="screen" id="quizScreen">
+    <h2 id="questionTitle">سؤال حب 💖</h2>
+    <p id="questionText"></p>
+
+    <button id="answer1" onclick="checkAnswer(0)"></button>
+    <button id="answer2" onclick="checkAnswer(1)"></button>
+    <button id="answer3" onclick="checkAnswer(2)"></button>
+  </div>
+
+  <!-- HEART GAME -->
+  <div class="screen" id="heartScreen">
+    <h2>لمّي القلوب 💕</h2>
+    <p>إضغط على 5 قلوب باش نكمّلو 😘</p>
+    <div id="gameArea"></div>
+  </div>
+
+  <!-- END SCREEN -->
+  <div class="screen" id="endScreen">
+    <h1>ربحتي 💖</h1>
+    <p>
+      إنتِ حياتي، قلبي، وكل شي عندي ❤️<br>
+      نحبك برشا يا منار 🌹<br>
+      وديما مع بعضنا إن شاء الله 💍
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
